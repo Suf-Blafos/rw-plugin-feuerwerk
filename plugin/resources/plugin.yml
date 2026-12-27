@@ -1,0 +1,6 @@
+name: Feuerwerk
+main: feuerwerk.FeuerwerkPlugin
+version: "1.00"
+author: SUF
+description: "Feuerwerk ohne Rauch und ohne Loch im Geldbeutel: Raketenbatterie (F), Schriftzuege am Himmel, 25 Effekte, fertige und eigene Shows, serverweit, Deutsch/Englisch. Befehl: /fw"
+website: https://github.com/Suf-Blafos/rw-plugin-feuerwerk

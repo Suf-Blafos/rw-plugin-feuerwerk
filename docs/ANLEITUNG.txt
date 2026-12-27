@@ -1,0 +1,110 @@
+FEUERWERK 1.00  by SUF
+======================
+
+INSTALLATION
+Den Ordner "Feuerwerk" aus der Zip nach RisingWorld\Plugins kopieren, Spiel bzw. Server neu starten.
+Im Log muss stehen: [Feuerwerk] Version 1.00 gestartet
+Wieder loswerden: Ordner loeschen.
+
+BEFEHLE
+/fw                      Raketenbatterie vor sich hertragen und hinstellen (F hinstellen, R drehen, ESC abbrechen)
+/fw fenster              Fenster ohne Batterie öffnen (ESC schließt)
+/fw text FROHES|FEST     Text sofort abschiessen ( | = neue Zeile)
+/fw effekt herz          Effekt abschiessen; ohne Namen kommt die Liste
+/fw show silvester       Show starten: willkommen, silvester, romantik, geburtstag, weihnachten, kunterbunt oder eine eigene
+/fw punkt                Abschusspunkt hier festlegen, /fw punkt weg hebt ihn auf
+/fw hell 100             Helligkeit der Schriften und Figuren einstellen (nur Admins)
+/fw korn 0.6             Feinheit der Funken, kleiner = feiner (nur Admins)
+/fw stop                 Alles sofort beenden
+/fw english              Sprache umstellen (zurück mit /fw deutsch), geht auch unten im Fenster
+/fw glimmen              Schrift glüht weich auf und ab (an/aus, nur Admins)
+/fw sparsam              Weniger Beiwerk, schont die Bildrate (jeder für sich, an/aus)
+/fw pracht               Lichtblitze und Originalschweif, nur für starke PCs (jeder für sich, an/aus)
+/fw messen               Misst, welcher Effekt wie viel Bildrate kostet (nur Admins)
+/fw labor                Vergleich: fünf Schweifrichtungen der Rakete (nur Admins)
+/fw schweif 2            Schweifrichtung 1 bis 5 festlegen, Standard 2 (nur Admins)
+/fw test                 Testreihe, etwa 75 Sekunden
+
+TEXTE
+Buchstaben, Umlaute, Ziffern, Satzzeichen, <3 (Herz), (*) (Stern), :) (Smiley), hoechstens 160 Zeichen.
+Bis 18 Buchstaben steht alles zusammen am Himmel. Bei längeren Texten erscheint jede Zeile einzeln, eine nach der anderen.
+Eine Zeile hat höchstens 20 Zeichen, das Fenster weist darauf hin. Längere Zeilen werden an Wortgrenzen getrennt.
+{jahr} = Jahr (im Dezember schon das neue), {name} = dein Name, {spieler} = wer die Show startet, {zeit} = Uhrzeit.
+
+RAKETENBATTERIE
+Mit /fw trägst du eine Kiste mit neun Raketen vor dir her, sie bleibt dabei am Boden. F stellt sie hin.
+Danach die Batterie ansehen und F drücken: Das Fenster geht auf, und alles daraus startet aus der Batterie.
+Beim Platzieren zeigt ein durchsichtiger Pfeil, wo das Bild am Himmel erscheint. R dreht. Steht die Kiste, ist der Pfeil weg.
+Später änderst du die Richtung links unter "Batterie" mit "Umdrehen", "Dorthin, wo ich hinschaue" oder "Versetzen".
+Links "Batterie": Show wählen und von selbst zünden lassen (alle 15 oder 30 Minuten, stündlich, alle 2 Stunden,
+täglich 0 Uhr). Es gilt die Uhr des Servers, die Shows starten zur vollen Zeit. Hat eine Show einen Countdown,
+beginnt sie früher, damit die Null genau auf die volle Zeit fällt. Ist niemand in der Nähe, fällt der Start aus.
+Den Zeitplan ändern, versetzen und abbauen kann nur der Besitzer oder ein Admin. Höchstens 60 Batterien je Welt.
+Sie bleiben nach einem Neustart stehen (Feuerwerk\batterien\WELT.txt).
+
+GEBURTSTAG
+Einmal fragt das Spiel, für wen das Feuerwerk ist. Der Name erscheint am Himmel. Das gilt für jede Show mit {name}.
+Bei einer Batterie wird der Name gemerkt und auch beim Start nach Zeitplan benutzt (links "Batterie", "Name ändern").
+Direkt per Befehl: /fw show geburtstag Alex
+
+BILDRATE UND RECHTE
+An einer fremden Batterie sehen Spieler nur ein kleines Fenster mit "Show abspielen". Einstellen können sie dort nichts.
+Einstellungen, "Grafik (nur für dich)": Sparsam zeigt weniger Beiwerk und kürzere Schweife, die Schrift bleibt lesbar.
+Es läuft immer nur eine Show. Eine geplante Show zur vollen Zeit geht vor und beendet eine laufende.
+Kommt in einer eigenen Show die nächste Schrift an derselben Stelle, zerfällt die vorige rechtzeitig.
+/fw vorrat schaltet die Wiederverwendung der Feuerwerke aus und ein (nur Admins, normal an, nur zum Vergleich).
+
+SPRACHE
+Das Plugin startet in der Sprache des Spiels: Deutsch bei Deutsch, bei allen anderen Sprachen Englisch.
+Die Flaggen unten links im Fenster schalten die Sprache um. Das gilt für jeden Spieler einzeln: Fenster, Meldungen, Etiketten der
+Kiste und die Schriftzüge der fertigen Shows. Startet eine Batterie von selbst, zählt die Sprache ihres Besitzers.
+
+BATTERIEN VERWALTEN
+Links "Alle Batterien" (Admins) oder "Meine Batterien": Liste mit Show, Besitzer, Entfernung und Zeitplan, nächste zuerst.
+"Bedienen" öffnet die Batterie auch aus der Ferne, "Versetzen" holt sie zu dir, "Löschen" baut sie nach Rückfrage ab.
+
+ADMIN (links "Admin", nur für Admins sichtbar)
+Batterien pro Spieler: so viele darf jeder Spieler aufstellen, normal 3. Admins sind nicht begrenzt.
+Wer darf Batterien aufstellen? "Alle Spieler" oder "Nur erlaubte Spieler". Bei "Nur erlaubte Spieler" gibst du Spieler
+einzeln mit "erlaubt" frei, sobald sie einmal online sind. Sie dürfen Batterien aufstellen, für ihre eigenen Batterien
+Shows auswählen und die Befehle benutzen. Alle anderen können das nicht.
+Wird ein Spieler gesperrt, bleiben seine Batterien stehen, er kann sie aber nicht mehr ändern.
+Fremde Batterien abspielen: "An" heißt, jeder startet mit F die Show, die an der Batterie festgelegt ist. Auswählen kann
+er sie nicht. "Aus" heißt, nur Besitzer und Admins können sie starten.
+
+SERVERWEIT AUSSPIELEN (nur Admins)
+Jeder Spieler auf dem Server sieht die Show vor sich am Himmel, dort wo er beim Start hinschaut, und in seiner Sprache.
+60 Sekunden vorher beginnt die Ansage im Chat, danach alle 10 Sekunden. Jeder sieht nur sein eigenes Feuerwerk.
+An der Batterie: "Serverweit ausspielen" einschalten und bestätigen. Das gilt für "Für alle starten" und für jeden Zeitplan.
+Per Befehl: /fw alle silvester. Abbrechen mit /fw stop, das kann nur ein Admin.
+
+EIGENE SHOWS
+Löschen: im "Show-Editor" das X neben der eigenen Show, dann bestätigen. Das darf, wer sie gespeichert hat, und jeder Admin.
+1. Links "Show-Editor" oeffnen, oben einen Namen eingeben. "Neu" beginnt eine leere Show.
+2. Links "Schriftzug" oder "Effekte": Text, Farbe und Groesse einstellen, dann "Zur Show hinzufügen". Das wird ein Schritt.
+3. Das in der Reihenfolge wiederholen, in der alles am Himmel erscheinen soll.
+4. Zurueck im "Show-Editor": Pause vor jedem Schritt und Seitenversatz einstellen, mit "Hoch" sortieren, mit "X" entfernen.
+5. "Ausprobieren" zeigt sie sofort, dann "Speichern". Nach jeder Aenderung erneut speichern.
+6. Die Show steht nun links unter "Eigene Shows" und laesst sich links unter "Batterie" auswaehlen und starten.
+Der Show-Editor selbst startet keine Shows.
+Diese Schritte zeigt im Spiel der Knopf "So geht's". Die Dateien liegen in Feuerwerk\shows und lassen sich im Texteditor aendern und weitergeben.
+
+EINSTELLUNGEN (einstellungen.properties, das Wichtigste auch im Fenster fuer Admins)
+feinkraft       Helligkeit von Schrift und Figuren (Standard 100)
+koernung        Groesse der Funken (Standard 0.6, kleiner = feiner)
+hoehe           wie hoch alles am Himmel steht (Standard 1 = Hoehe der Spielraketen)
+partikelkraft   Helligkeit der grossen Feuerwerke (Standard 1000)
+lichtkraft      Lichtblitz auf der Landschaft, 0 = aus
+lautstaerke     0 = stumm
+tonabstand      so nah am Spieler (Meter) wird der Knall abgespielt, sonst waere er zu leise
+sichtweite      nur Spieler in diesem Umkreis bekommen das Feuerwerk geschickt
+maxObjekte      Obergrenze gleichzeitiger Objekte am Himmel
+abklingzeit     Sekunden zwischen zwei Schuessen (gilt nicht fuer Admins)
+stellenAlle      true = alle Spieler dürfen Batterien aufstellen, false = nur die unter erlaubt.N
+proSpieler       Batterien je Spieler (Standard 3)
+fremdeAbspielen  true = jeder darf die festgelegte Show einer fremden Batterie starten
+raketenBunt     true = alle normalen Spielraketen bekommen Zufallsfarben
+debug           true = schreibt Sendungen je Objekt und die Werte der Spielraketen ins Log
+
+LIZENZ
+MIT-Lizenz, Quellcode und neue Versionen: https://github.com/Suf-Blafos/rw-plugin-feuerwerk

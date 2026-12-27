@@ -1,0 +1,7 @@
+build/
+out/
+*.class
+__pycache__/
+*.pyc
+*.jar
+*.zip

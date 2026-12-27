@@ -1,0 +1,85 @@
+FIREWORKS 1.00  by SUF
+======================
+
+INSTALLATION
+Copy the folder "Feuerwerk" from the zip to RisingWorld\Plugins, then restart the game or server.
+The log must show: [Feuerwerk] Version 1.00 gestartet
+To remove it, delete the folder.
+
+LANGUAGE
+The plugin starts in the language of your game: German if it is German, English for every other language.
+The flags at the bottom left of the window switch the language for you only: window, messages,
+crate labels and the lettering of the ready-made shows. Also: /fw english and /fw deutsch.
+When a battery launches on its own, its owner's language counts.
+
+COMMANDS
+/fw                      Carry a rocket battery in front of you and place it (F place, R rotate, ESC cancel)
+/fw window               Open the window without a battery (ESC closes it)
+/fw text HAPPY|PARTY     Launch text immediately ( | = new line)
+/fw effect heart         Launch an effect; without a name you get the list
+/fw show newyear         Start a show: welcome, newyear, romance, birthday, christmas, mixed bag or your own
+/fw point                Set the launch point here, /fw point off removes it
+/fw bright 100           Brightness of lettering and figures (admins only)
+/fw grain 0.6            Fineness of the sparks, smaller = finer (admins only)
+/fw stop                 Stop everything
+/fw glow                 Lettering glows softly up and down (on/off, admins only)
+/fw economy              Fewer extras, helps your frame rate (each player, on/off)
+/fw full                 Flashes and original trails, strong PCs only (each player, on/off)
+/fw measure              Measures how much frame rate each effect costs (admins only)
+/fw test                 Test series, about 75 seconds
+
+TEXT
+Letters, digits, punctuation, <3 (heart), (*) (star), :) (smiley), up to 160 characters.
+Up to 18 letters stand in the sky together. With longer texts each line appears on its own, one after another.
+A line has at most 20 characters, the window tells you. Longer lines are split between words.
+{jahr} = year (in December already the new one), {name} = your name, {spieler} = whoever starts the show, {zeit} = time of day.
+
+ROCKET BATTERY
+/fw lets you carry a crate with nine rockets, it stays on the ground. F places it. While carrying it, a transparent arrow
+shows where the show will appear in the sky; R rotates. Then look at the crate and press F to open the window.
+"Battery" tab: choose a show and let it launch automatically (every 15 or 30 minutes, hourly, every 2 hours, daily at
+midnight). Server time applies. If a show has a countdown, it starts earlier so that zero falls exactly on the full time.
+If nobody is nearby, the launch is skipped. Only the owner or an admin can change the schedule, move or remove a battery.
+At most 60 batteries per world. They stay after a restart.
+
+BIRTHDAY
+Before the start the game asks who the fireworks are for. The name appears in the sky. This applies to every show with {name}.
+A battery remembers the name and uses it for scheduled launches too ("Battery" tab, "Change name").
+Directly by command: /fw show birthday Alex
+
+FRAME RATE AND RIGHTS
+At a battery of somebody else players only see a small window with "Play show". They cannot change anything there.
+Settings, "Graphics (only for you)": Economy shows fewer extras and shorter trails, lettering stays readable.
+Only one show runs at a time. A scheduled show takes priority and ends a running one.
+
+MANAGING BATTERIES
+"All batteries" (admins) or "My batteries" on the left: a list with show, owner, distance and schedule, nearest first.
+"Operate" opens a battery even from afar, "Move" brings it to you, "Delete" removes it after asking.
+
+ADMIN ("Admin" on the left, visible to admins only)
+Batteries per player: how many each player may place, 3 by default. Admins are not limited.
+Who may place batteries? "All players" or "Allowed players only". With "Allowed players only" you approve players one by
+one with "allowed" once they are online. They may place batteries, choose shows for their own batteries and use the
+commands. Nobody else can. If a player is blocked, their batteries stay but they can no longer change them.
+Play others' batteries: "On" means everyone starts the show set at the battery with F, without choosing it. "Off" means
+only its owner and admins can start it.
+
+SERVER-WIDE SHOWS (admins only)
+Every player on the server sees the show in the sky in front of them, where they are looking at the start, in their language.
+The chat announces it 60 seconds before and then every 10 seconds. Everyone only sees their own fireworks.
+At the battery: switch on "Play server-wide" and confirm. It applies to "Start for everyone" and to every schedule.
+By command: /fw all newyear. Cancel with /fw stop, only an admin can do that.
+
+YOUR OWN SHOWS
+Delete: the X next to your show in the "Show editor", then confirm. Whoever saved it and every admin may do this.
+1. Open the "Show editor" and enter a name at the top. "New" starts an empty show.
+2. "Lettering" or "Effects" tab: set text, colour and size, then "Add to show". That becomes one step.
+3. Repeat this in the order everything should appear in the sky.
+4. Back in the "Show editor": set the pause before each step and the offset, reorder with "Up", remove with "X".
+5. "Try out" to watch it, then "Save". Save again after every change.
+6. The show is now listed on the left under "Your shows". Select and launch it under "Battery".
+In the game the "How to" button shows these steps.
+The files are in Feuerwerk\shows and can be edited in a text editor and shared.
+
+LICENCE
+MIT licence, source code and new versions: https://github.com/Suf-Blafos/rw-plugin-feuerwerk
