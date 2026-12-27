@@ -80,6 +80,10 @@ Das Feuerwerk enthält Blitze und schnelle Lichtwechsel. Wer darauf empfindlich 
 
 Dieses Plugin wurde mit Hilfe von KI (Claude) erstellt. Es wurde im Einzelspieler und zusammen mit Mitspielern getestet, der Code wurde aber nicht von einem professionellen Entwickler geprüft. Rückmeldungen sind willkommen. Nutzung auf eigene Verantwortung.
 
+### Danke
+
+Die Idee zu diesem Plugin stammt von der Spielerin **SonoBionda**. Sie hat es außerdem im Spiel getestet und mitentwickelt. Vielen Dank dafür!
+
 Guten Rutsch, und bitte trotzdem Abstand halten. Alte Gewohnheit.
 
 SUF
@@ -154,6 +158,10 @@ Replace `Feuerwerk.jar` and the two text files. Do not delete the folders `batte
 The fireworks contain flashes and rapid light changes. Avoid them if you are sensitive to these.
 
 This plugin was created with the help of AI (Claude). It has been tested in singleplayer and with other players, but the code has not been reviewed by a professional developer. Feedback is welcome. Use at your own risk.
+
+### Thanks
+
+The idea for this plugin came from the player **SonoBionda**, who also tested it in game and helped develop it. Thank you very much!
 
 Happy New Year, and please keep your distance anyway. Old habit.
 
